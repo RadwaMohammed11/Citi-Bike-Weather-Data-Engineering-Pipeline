@@ -1,0 +1,12 @@
+{
+    "ingestion_date": "2026-12-20T23:03:29.687096",
+    "bike_source": "Citi Bike CSV",
+    "bike_files": [
+        "202401-citibike-tripdata_1.csv",
+        "202401-citibike-tripdata_2.csv"
+    ],
+    "total_bike_trips": 1888085,
+    "weather_source": "Open-Meteo JSON",
+    "weather_records": 744,
+    "status": "SUCCESS"
+}

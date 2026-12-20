@@ -1,0 +1,66 @@
+{
+    "bike_data": {
+        "original_rows": 1888085,
+        "duplicates_removed": 0,
+        "cleaned_rows": 1888085,
+        "missing_before": {
+            "ride_id": 0,
+            "rideable_type": 0,
+            "started_at": 0,
+            "ended_at": 0,
+            "start_station_name": 1160,
+            "start_station_id": 1160,
+            "end_station_name": 5505,
+            "end_station_id": 5505,
+            "start_lat": 1160,
+            "start_lng": 1160,
+            "end_lat": 5486,
+            "end_lng": 5486,
+            "member_casual": 0
+        },
+        "missing_after": {
+            "ride_id": 0,
+            "rideable_type": 0,
+            "started_at": 0,
+            "ended_at": 0,
+            "start_station_name": 0,
+            "start_station_id": 0,
+            "end_station_name": 0,
+            "end_station_id": 0,
+            "start_lat": 1160,
+            "start_lng": 1160,
+            "end_lat": 5486,
+            "end_lng": 5486,
+            "member_casual": 0,
+            "trip_hour": 0,
+            "duration_minutes": 0
+        }
+    },
+    "weather_data": {
+        "original_rows": 744,
+        "duplicates_removed": 0,
+        "cleaned_rows": 744,
+        "missing_before": {
+            "time": 0,
+            "temperature_2m": 0,
+            "relative_humidity_2m": 0,
+            "precipitation": 0,
+            "wind_speed_10m": 0
+        },
+        "missing_after": {
+            "weather_hour": 0,
+            "temperature": 0,
+            "humidity": 0,
+            "precipitation": 0,
+            "wind_speed": 0
+        },
+        "source_timezone": "America/New_York",
+        "source_units": {
+            "time": "iso8601",
+            "temperature_2m": "\u00b0C",
+            "relative_humidity_2m": "%",
+            "precipitation": "mm",
+            "wind_speed_10m": "km/h"
+        }
+    }
+}
