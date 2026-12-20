@@ -1,0 +1,32 @@
+{
+    "bike_data": {
+        "total_records": 1888085,
+        "passed_records": 1881631,
+        "quarantined_records": 6454,
+        "quality_score": 99.66,
+        "failed_per_rule": {
+            "missing_required_values": 0,
+            "duplicate_ride_id": 0,
+            "invalid_trip_duration": 0,
+            "invalid_start_coordinates": 1160,
+            "invalid_end_coordinates": 5486,
+            "invalid_member_type": 0,
+            "invalid_bike_type": 0,
+            "missing_weather_reference": 410
+        }
+    },
+    "weather_data": {
+        "total_records": 744,
+        "passed_records": 744,
+        "quarantined_records": 0,
+        "quality_score": 100.0,
+        "failed_per_rule": {
+            "missing_weather_values": 0,
+            "duplicate_weather_hour": 0,
+            "invalid_temperature": 0,
+            "invalid_humidity": 0,
+            "invalid_precipitation": 0,
+            "invalid_wind_speed": 0
+        }
+    }
+}
