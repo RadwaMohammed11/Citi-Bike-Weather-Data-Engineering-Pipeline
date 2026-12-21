@@ -1,3 +1,4 @@
 *.csv filter=lfs diff=lfs merge=lfs -text
 data/silver/bike_trips_clean.parquet filter=lfs diff=lfs merge=lfs -text
 data/silver/bike_trips_validated.parquet filter=lfs diff=lfs merge=lfs -text
+data/gold/bike_weather_integrated.parquet filter=lfs diff=lfs merge=lfs -text
