@@ -87,3 +87,57 @@ python src/quality.py
 ```
 
 Large Parquet files are managed using Git LFS.
+
+## Gold Layer - Data Integration and Aggregation
+
+### 1. Data Integration
+
+The Gold layer integrates validated Citi Bike trip data and weather data from the Silver layer to produce analytics-ready datasets.
+
+The integration process includes:
+
+- Loading validated bike trips and weather datasets.
+- Joining bike trips with weather records using hourly timestamps.
+- Creating time-based features for analysis.
+- Generating hourly and daily aggregated datasets.
+- Saving analytics-ready datasets in Parquet format.
+- Generating a JSON integration report.
+
+### 2. Integration Results
+
+| Metric | Result |
+|---|---:|
+| Bike input records | 1,881,631 |
+| Weather input records | 744 |
+| Integrated records | 1,881,631 |
+| Unmatched records | 0 |
+| Match rate | 100% |
+| Hourly analytics records | 744 |
+| Daily analytics records | 31 |
+
+All validated bike trips were successfully matched with weather records.
+
+### 3. Output Files
+
+Gold Layer:
+
+- `data/gold/bike_weather_integrated.parquet`
+- `data/gold/hourly_analytics.parquet`
+- `data/gold/daily_analytics.parquet`
+
+Reports:
+
+- `logs/gold_report.json`
+
+### 4. How to Run
+
+Run the Gold layer pipeline after completing the data cleaning and quality validation pipelines:
+
+```bash
+python src/gold.py
+```
+
+The large integrated Parquet file is managed using Git LFS.
+
+The Gold layer provides analytics-ready datasets for studying the relationship between weather conditions and Citi Bike usage patterns.
+

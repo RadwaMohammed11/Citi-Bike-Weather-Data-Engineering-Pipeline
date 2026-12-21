@@ -1,0 +1,15 @@
+{
+    "status": "success",
+    "bike_input_records": 1881631,
+    "weather_input_records": 744,
+    "integrated_records": 1881631,
+    "unmatched_records": 0,
+    "match_rate_percent": 100.0,
+    "hourly_records": 744,
+    "daily_records": 31,
+    "output_files": [
+        "data/gold/bike_weather_integrated.parquet",
+        "data/gold/hourly_analytics.parquet",
+        "data/gold/daily_analytics.parquet"
+    ]
+}
